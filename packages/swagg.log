@@ -1,0 +1,18 @@
+Package: swagg
+Fetcher: github
+Source:  https://github.com/isamert/swagg.el
+
+Updating /mnt/store/melpa/working/swagg/
+Checking out 841159b8db75fd600c929e7d09c87526d94d0756
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/swagg/
+  to /tmp/swaggLMn12P/swagg-20250413.1409
+    swagg.el -> swagg.el
+Created swagg-20250413.1409.tar containing:
+  swagg-20250413.1409/
+  swagg-20250413.1409/swagg-pkg.el
+  swagg-20250413.1409/swagg.el
+ ✓ Success:
+  2025-08-17T00:49:08+0000  swagg-20250413.1409.entry
+  2025-08-17T00:49:08+0000  swagg-20250413.1409.tar
+Built swagg in 3.165s, finished at 2025-08-17T00:49:09+0000

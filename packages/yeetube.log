@@ -1,0 +1,20 @@
+Package: yeetube
+Fetcher: git
+Source:  https://git.thanosapollo.org/yeetube
+
+Updating /mnt/store/melpa/working/yeetube/
+Checking out bc094600f5b39a7d1f6c6aeb125054fab276fb9a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/yeetube/
+  to /tmp/yeetubea3ywcY/yeetube-20250815.610
+    yeetube-mpv.el -> yeetube-mpv.el
+    yeetube.el -> yeetube.el
+Created yeetube-20250815.610.tar containing:
+  yeetube-20250815.610/
+  yeetube-20250815.610/yeetube-mpv.el
+  yeetube-20250815.610/yeetube-pkg.el
+  yeetube-20250815.610/yeetube.el
+ ✓ Success:
+  2025-08-17T00:57:18+0000  yeetube-20250815.610.entry
+  2025-08-17T00:57:18+0000  yeetube-20250815.610.tar
+Built yeetube in 7.321s, finished at 2025-08-17T00:57:19+0000

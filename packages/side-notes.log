@@ -1,0 +1,18 @@
+Package: side-notes
+Fetcher: github
+Source:  https://github.com/rnkn/side-notes
+
+Updating /mnt/store/melpa/working/side-notes/
+Checking out 96a142dfd5768d66b1d574027e13c572e4c82a87
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/side-notes/
+  to /tmp/side-notesIg04Ng/side-notes-20240629.1008
+    side-notes.el -> side-notes.el
+Created side-notes-20240629.1008.tar containing:
+  side-notes-20240629.1008/
+  side-notes-20240629.1008/side-notes-pkg.el
+  side-notes-20240629.1008/side-notes.el
+ ✓ Success:
+  2025-08-17T00:46:03+0000  side-notes-20240629.1008.entry
+  2025-08-17T00:46:02+0000  side-notes-20240629.1008.tar
+Built side-notes in 3.499s, finished at 2025-08-17T00:46:03+0000

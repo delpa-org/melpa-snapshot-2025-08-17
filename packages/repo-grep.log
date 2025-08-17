@@ -1,0 +1,18 @@
+Package: repo-grep
+Fetcher: github
+Source:  https://github.com/BHFock/repo-grep
+
+Updating /mnt/store/melpa/working/repo-grep/
+Checking out d2732d30eb9b2a5b4fc3359f40424bd4a4dc2d4d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/repo-grep/
+  to /tmp/repo-grepOOhpc6/repo-grep-20250714.627
+    repo-grep.el -> repo-grep.el
+Created repo-grep-20250714.627.tar containing:
+  repo-grep-20250714.627/
+  repo-grep-20250714.627/repo-grep-pkg.el
+  repo-grep-20250714.627/repo-grep.el
+ ✓ Success:
+  2025-08-17T00:42:58+0000  repo-grep-20250714.627.entry
+  2025-08-17T00:42:58+0000  repo-grep-20250714.627.tar
+Built repo-grep in 2.828s, finished at 2025-08-17T00:42:58+0000

@@ -1,0 +1,68 @@
+Package: forge
+Fetcher: github
+Source:  https://github.com/magit/forge
+
+Updating /mnt/store/melpa/working/forge/
+Checking out 3402272a8932e826d709c3b1c2d4ef40909e7246
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/forge/
+  to /tmp/forgeL1lzd1/forge-20250807.1144
+  ! lisp/forge-bitbucket.el -> forge-bitbucket.el
+  ! lisp/forge-client.el -> forge-client.el
+  ! lisp/forge-commands.el -> forge-commands.el
+  ! lisp/forge-core.el -> forge-core.el
+  ! lisp/forge-db.el -> forge-db.el
+  ! lisp/forge-discussion.el -> forge-discussion.el
+  ! lisp/forge-forgejo.el -> forge-forgejo.el
+  ! lisp/forge-gitea.el -> forge-gitea.el
+  ! lisp/forge-github.el -> forge-github.el
+  ! lisp/forge-gitlab.el -> forge-gitlab.el
+  ! lisp/forge-gogs.el -> forge-gogs.el
+  ! lisp/forge-issue.el -> forge-issue.el
+  ! lisp/forge-notify.el -> forge-notify.el
+  ! lisp/forge-post.el -> forge-post.el
+  ! lisp/forge-pullreq.el -> forge-pullreq.el
+  ! lisp/forge-repo.el -> forge-repo.el
+  ! lisp/forge-repos.el -> forge-repos.el
+  ! lisp/forge-revnote.el -> forge-revnote.el
+  ! lisp/forge-semi.el -> forge-semi.el
+  ! lisp/forge-tablist.el -> forge-tablist.el
+  ! lisp/forge-topic.el -> forge-topic.el
+  ! lisp/forge-topics.el -> forge-topics.el
+  ! lisp/forge.el -> forge.el
+  ! docs/forge.texi -> forge.texi
+    .dir-locals.el -> .dir-locals.el
+Generating forge.info
+Created forge-20250807.1144.tar containing:
+  forge-20250807.1144/
+  forge-20250807.1144/.dir-locals.el
+  forge-20250807.1144/dir
+  forge-20250807.1144/forge-bitbucket.el
+  forge-20250807.1144/forge-client.el
+  forge-20250807.1144/forge-commands.el
+  forge-20250807.1144/forge-core.el
+  forge-20250807.1144/forge-db.el
+  forge-20250807.1144/forge-discussion.el
+  forge-20250807.1144/forge-forgejo.el
+  forge-20250807.1144/forge-gitea.el
+  forge-20250807.1144/forge-github.el
+  forge-20250807.1144/forge-gitlab.el
+  forge-20250807.1144/forge-gogs.el
+  forge-20250807.1144/forge-issue.el
+  forge-20250807.1144/forge-notify.el
+  forge-20250807.1144/forge-pkg.el
+  forge-20250807.1144/forge-post.el
+  forge-20250807.1144/forge-pullreq.el
+  forge-20250807.1144/forge-repo.el
+  forge-20250807.1144/forge-repos.el
+  forge-20250807.1144/forge-revnote.el
+  forge-20250807.1144/forge-semi.el
+  forge-20250807.1144/forge-tablist.el
+  forge-20250807.1144/forge-topic.el
+  forge-20250807.1144/forge-topics.el
+  forge-20250807.1144/forge.el
+  forge-20250807.1144/forge.info
+ ✓ Success:
+  2025-08-17T00:10:03+0000  forge-20250807.1144.entry
+  2025-08-17T00:10:03+0000  forge-20250807.1144.tar
+Built forge in 6.128s, finished at 2025-08-17T00:10:04+0000

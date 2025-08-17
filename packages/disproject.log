@@ -1,0 +1,18 @@
+Package: disproject
+Fetcher: github
+Source:  https://github.com/aurtzy/disproject
+
+Updating /mnt/store/melpa/working/disproject/
+Checking out 0d377fafa1cd7caf1cf3d6bf277c382c911ccb30
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/disproject/
+  to /tmp/disprojectlLpOTg/disproject-20250809.251
+    disproject.el -> disproject.el
+Created disproject-20250809.251.tar containing:
+  disproject-20250809.251/
+  disproject-20250809.251/disproject-pkg.el
+  disproject-20250809.251/disproject.el
+ ✓ Success:
+  2025-08-16T23:58:52+0000  disproject-20250809.251.entry
+  2025-08-16T23:58:52+0000  disproject-20250809.251.tar
+Built disproject in 2.751s, finished at 2025-08-16T23:58:52+0000

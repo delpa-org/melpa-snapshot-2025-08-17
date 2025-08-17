@@ -1,0 +1,18 @@
+Package: lively
+Fetcher: github
+Source:  https://github.com/purcell/lively
+
+Updating /mnt/store/melpa/working/lively/
+Checking out 348675828c6a81bfa1ac311ca465aad813542c1b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/lively/
+  to /tmp/livelydt8V6r/lively-20171005.754
+    lively.el -> lively.el
+Created lively-20171005.754.tar containing:
+  lively-20171005.754/
+  lively-20171005.754/lively-pkg.el
+  lively-20171005.754/lively.el
+ ✓ Success:
+  2025-08-17T00:24:21+0000  lively-20171005.754.entry
+  2025-08-17T00:24:20+0000  lively-20171005.754.tar
+Built lively in 4.343s, finished at 2025-08-17T00:24:22+0000

@@ -1,0 +1,32 @@
+Package: mono-complete
+Fetcher: codeberg
+Source:  https://codeberg.org/ideasman42/emacs-mono-complete
+
+Updating /mnt/store/melpa/working/mono-complete/
+Checking out 3e4b84606f2c5c4563c4491ca63f88baf5b0f465
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mono-complete/
+  to /tmp/mono-completewUYrF9/mono-complete-20250611.321
+    mono-complete-backend-capf.el -> mono-complete-backend-capf.el
+    mono-complete-backend-dabbrev.el -> mono-complete-backend-dabbrev.el
+    mono-complete-backend-filesystem.el -> mono-complete-backend-filesystem.el
+    mono-complete-backend-spell-fu.el -> mono-complete-backend-spell-fu.el
+    mono-complete-backend-whole-line.el -> mono-complete-backend-whole-line.el
+    mono-complete-backend-word-predict.el -> mono-complete-backend-word-predict.el
+    mono-complete.el -> mono-complete.el
+    mono-complete-backend-word-predict.py -> mono-complete-backend-word-predict.py
+Created mono-complete-20250611.321.tar containing:
+  mono-complete-20250611.321/
+  mono-complete-20250611.321/mono-complete-backend-capf.el
+  mono-complete-20250611.321/mono-complete-backend-dabbrev.el
+  mono-complete-20250611.321/mono-complete-backend-filesystem.el
+  mono-complete-20250611.321/mono-complete-backend-spell-fu.el
+  mono-complete-20250611.321/mono-complete-backend-whole-line.el
+  mono-complete-20250611.321/mono-complete-backend-word-predict.el
+  mono-complete-20250611.321/mono-complete-backend-word-predict.py
+  mono-complete-20250611.321/mono-complete-pkg.el
+  mono-complete-20250611.321/mono-complete.el
+ ✓ Success:
+  2025-08-17T00:28:00+0000  mono-complete-20250611.321.entry
+  2025-08-17T00:28:00+0000  mono-complete-20250611.321.tar
+Built mono-complete in 3.588s, finished at 2025-08-17T00:28:01+0000

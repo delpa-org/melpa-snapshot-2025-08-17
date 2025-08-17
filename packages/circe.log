@@ -1,0 +1,54 @@
+Package: circe
+Fetcher: github
+Source:  https://github.com/emacs-circe/circe
+
+Updating /mnt/store/melpa/working/circe/
+Checking out a0aada8cbb381228c80d98b81ebdec30012c512e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/circe/
+  to /tmp/circeE8NwNi/circe-20250713.1752
+    circe-chanop.el -> circe-chanop.el
+    circe-color-nicks.el -> circe-color-nicks.el
+    circe-compat.el -> circe-compat.el
+    circe-display-images.el -> circe-display-images.el
+    circe-lagmon.el -> circe-lagmon.el
+    circe-new-day-notifier.el -> circe-new-day-notifier.el
+    circe.el -> circe.el
+    irc.el -> irc.el
+    lcs.el -> lcs.el
+    lui-autopaste.el -> lui-autopaste.el
+    lui-format.el -> lui-format.el
+    lui-irc-colors.el -> lui-irc-colors.el
+    lui-logging.el -> lui-logging.el
+    lui-track-bar.el -> lui-track-bar.el
+    lui-track.el -> lui-track.el
+    lui.el -> lui.el
+    make-tls-process.el -> make-tls-process.el
+    shorten.el -> shorten.el
+    tracking.el -> tracking.el
+Created circe-20250713.1752.tar containing:
+  circe-20250713.1752/
+  circe-20250713.1752/circe-chanop.el
+  circe-20250713.1752/circe-color-nicks.el
+  circe-20250713.1752/circe-compat.el
+  circe-20250713.1752/circe-display-images.el
+  circe-20250713.1752/circe-lagmon.el
+  circe-20250713.1752/circe-new-day-notifier.el
+  circe-20250713.1752/circe-pkg.el
+  circe-20250713.1752/circe.el
+  circe-20250713.1752/irc.el
+  circe-20250713.1752/lcs.el
+  circe-20250713.1752/lui-autopaste.el
+  circe-20250713.1752/lui-format.el
+  circe-20250713.1752/lui-irc-colors.el
+  circe-20250713.1752/lui-logging.el
+  circe-20250713.1752/lui-track-bar.el
+  circe-20250713.1752/lui-track.el
+  circe-20250713.1752/lui.el
+  circe-20250713.1752/make-tls-process.el
+  circe-20250713.1752/shorten.el
+  circe-20250713.1752/tracking.el
+ ✓ Success:
+  2025-08-16T23:52:12+0000  circe-20250713.1752.entry
+  2025-08-16T23:52:12+0000  circe-20250713.1752.tar
+Built circe in 3.270s, finished at 2025-08-16T23:52:12+0000

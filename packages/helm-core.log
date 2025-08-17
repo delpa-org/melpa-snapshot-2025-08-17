@@ -1,0 +1,24 @@
+Package: helm-core
+Fetcher: github
+Source:  https://github.com/emacs-helm/helm
+
+Updating /mnt/store/melpa/working/helm-core/
+Checking out 01ae48a989cdc8665692d5a18c5a386ba0a646ed
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/helm-core/
+  to /tmp/helm-corexF97GD/helm-core-20250815.1313
+    helm-core.el -> helm-core.el
+    helm-lib.el -> helm-lib.el
+    helm-source.el -> helm-source.el
+    helm-multi-match.el -> helm-multi-match.el
+Created helm-core-20250815.1313.tar containing:
+  helm-core-20250815.1313/
+  helm-core-20250815.1313/helm-core-pkg.el
+  helm-core-20250815.1313/helm-core.el
+  helm-core-20250815.1313/helm-lib.el
+  helm-core-20250815.1313/helm-multi-match.el
+  helm-core-20250815.1313/helm-source.el
+ ✓ Success:
+  2025-08-17T00:14:49+0000  helm-core-20250815.1313.entry
+  2025-08-17T00:14:49+0000  helm-core-20250815.1313.tar
+Built helm-core in 3.166s, finished at 2025-08-17T00:14:50+0000

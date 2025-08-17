@@ -1,0 +1,18 @@
+Package: no-littering
+Fetcher: github
+Source:  https://github.com/emacscollective/no-littering
+
+Updating /mnt/store/melpa/working/no-littering/
+Checking out 5930b1c6de1b54890c25b1d862071e9274f1b2db
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/no-littering/
+  to /tmp/no-litteringqx5hVs/no-littering-20250812.1334
+    no-littering.el -> no-littering.el
+Created no-littering-20250812.1334.tar containing:
+  no-littering-20250812.1334/
+  no-littering-20250812.1334/no-littering-pkg.el
+  no-littering-20250812.1334/no-littering.el
+ ✓ Success:
+  2025-08-17T00:30:20+0000  no-littering-20250812.1334.entry
+  2025-08-17T00:30:19+0000  no-littering-20250812.1334.tar
+Built no-littering in 2.774s, finished at 2025-08-17T00:30:20+0000

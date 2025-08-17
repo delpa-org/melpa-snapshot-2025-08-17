@@ -1,0 +1,18 @@
+Package: ninetyfive
+Fetcher: github
+Source:  https://github.com/ninetyfive-gg/ninetyfive.el
+
+Updating /mnt/store/melpa/working/ninetyfive/
+Checking out 728102e10377448dc9ef58fd7e246120283b8323
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ninetyfive/
+  to /tmp/ninetyfive8E5Th4/ninetyfive-20250728.1427
+    ninetyfive.el -> ninetyfive.el
+Created ninetyfive-20250728.1427.tar containing:
+  ninetyfive-20250728.1427/
+  ninetyfive-20250728.1427/ninetyfive-pkg.el
+  ninetyfive-20250728.1427/ninetyfive.el
+ ✓ Success:
+  2025-08-17T00:30:03+0000  ninetyfive-20250728.1427.entry
+  2025-08-17T00:30:03+0000  ninetyfive-20250728.1427.tar
+Built ninetyfive in 3.482s, finished at 2025-08-17T00:30:04+0000

@@ -1,0 +1,18 @@
+Package: persp-mode
+Fetcher: github
+Source:  https://github.com/Bad-ptr/persp-mode.el
+
+Updating /mnt/store/melpa/working/persp-mode/
+Checking out 82680795b3dbb9f9fb023b1754902f38519d9875
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/persp-mode/
+  to /tmp/persp-modeyRQfBg/persp-mode-20250814.1552
+    persp-mode.el -> persp-mode.el
+Created persp-mode-20250814.1552.tar containing:
+  persp-mode-20250814.1552/
+  persp-mode-20250814.1552/persp-mode-pkg.el
+  persp-mode-20250814.1552/persp-mode.el
+ ✓ Success:
+  2025-08-17T00:37:46+0000  persp-mode-20250814.1552.entry
+  2025-08-17T00:37:46+0000  persp-mode-20250814.1552.tar
+Built persp-mode in 2.923s, finished at 2025-08-17T00:37:47+0000

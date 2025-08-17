@@ -1,0 +1,18 @@
+Package: earl
+Fetcher: github
+Source:  https://github.com/axelf4/earl
+
+Updating /mnt/store/melpa/working/earl/
+Checking out aa10aae9891a599f523f269cc391ed316775d12a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/earl/
+  to /tmp/earle93nXG/earl-20241020.1847
+    earl.el -> earl.el
+Created earl-20241020.1847.tar containing:
+  earl-20241020.1847/
+  earl-20241020.1847/earl-pkg.el
+  earl-20241020.1847/earl.el
+ ✓ Success:
+  2025-08-17T00:00:35+0000  earl-20241020.1847.entry
+  2025-08-17T00:00:34+0000  earl-20241020.1847.tar
+Built earl in 6.352s, finished at 2025-08-17T00:00:37+0000

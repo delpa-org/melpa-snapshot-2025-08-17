@@ -1,0 +1,18 @@
+Package: thrift
+Fetcher: github
+Source:  https://github.com/facebook/fbthrift
+
+Updating /mnt/store/melpa/working/thrift/
+Checking out 9ec44312b08fb069b542d01f7371006642706418
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/thrift/
+  to /tmp/thriftOcfL5e/thrift-20250811.1423
+  ! thrift/contrib/thrift.el -> thrift.el
+Created thrift-20250811.1423.tar containing:
+  thrift-20250811.1423/
+  thrift-20250811.1423/thrift-pkg.el
+  thrift-20250811.1423/thrift.el
+ ✓ Success:
+  2025-08-17T00:50:47+0000  thrift-20250811.1423.entry
+  2025-08-17T00:50:47+0000  thrift-20250811.1423.tar
+Built thrift in 7.207s, finished at 2025-08-17T00:50:48+0000

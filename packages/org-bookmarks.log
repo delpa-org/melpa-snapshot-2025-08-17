@@ -1,0 +1,18 @@
+Package: org-bookmarks
+Fetcher: git
+Source:  https://repo.or.cz/org-bookmarks.git
+
+Updating /mnt/store/melpa/working/org-bookmarks/
+Checking out 32c0790c7f116d1346e8727374baacd4254c2c27
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-bookmarks/
+  to /tmp/org-bookmarksoEAt2y/org-bookmarks-20250813.918
+    org-bookmarks.el -> org-bookmarks.el
+Created org-bookmarks-20250813.918.tar containing:
+  org-bookmarks-20250813.918/
+  org-bookmarks-20250813.918/org-bookmarks-pkg.el
+  org-bookmarks-20250813.918/org-bookmarks.el
+ ✓ Success:
+  2025-08-17T00:32:47+0000  org-bookmarks-20250813.918.entry
+  2025-08-17T00:32:47+0000  org-bookmarks-20250813.918.tar
+Built org-bookmarks in 4.055s, finished at 2025-08-17T00:32:48+0000

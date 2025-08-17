@@ -1,0 +1,27 @@
+Package: org-link-beautify
+Fetcher: git
+Source:  https://repo.or.cz/org-link-beautify.git
+
+Updating /mnt/store/melpa/working/org-link-beautify/
+Checking out a5e2c4ba4ad19f1317f3418f26435a75b5c6d0ad
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-link-beautify/
+  to /tmp/org-link-beautify3h2v95/org-link-beautify-20250812.1117
+    org-link-beautify-new.el -> org-link-beautify-new.el
+    org-link-beautify-old.el -> org-link-beautify-old.el
+    org-link-beautify.el -> org-link-beautify.el
+    scripts => scripts
+Created org-link-beautify-20250812.1117.tar containing:
+  org-link-beautify-20250812.1117/
+  org-link-beautify-20250812.1117/org-link-beautify-new.el
+  org-link-beautify-20250812.1117/org-link-beautify-old.el
+  org-link-beautify-20250812.1117/org-link-beautify-pkg.el
+  org-link-beautify-20250812.1117/org-link-beautify.el
+  org-link-beautify-20250812.1117/scripts/
+  org-link-beautify-20250812.1117/scripts/thumbnailer-epub.py
+  org-link-beautify-20250812.1117/scripts/thumbnailer-video.py
+  org-link-beautify-20250812.1117/scripts/thumbnailer.py
+ ✓ Success:
+  2025-08-17T00:33:41+0000  org-link-beautify-20250812.1117.entry
+  2025-08-17T00:33:41+0000  org-link-beautify-20250812.1117.tar
+Built org-link-beautify in 4.088s, finished at 2025-08-17T00:33:42+0000

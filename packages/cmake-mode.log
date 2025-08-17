@@ -1,0 +1,18 @@
+Package: cmake-mode
+Fetcher: git
+Source:  https://gitlab.kitware.com/cmake/cmake.git
+
+Updating /mnt/store/melpa/working/cmake-mode/
+Checking out 2a2c2e0b2658f7c07e00fcf649882fd5578c2fc1
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/cmake-mode/
+  to /tmp/cmake-mode6kq6ff/cmake-mode-20250805.1455
+  ! Auxiliary/cmake-mode.el -> cmake-mode.el
+Created cmake-mode-20250805.1455.tar containing:
+  cmake-mode-20250805.1455/
+  cmake-mode-20250805.1455/cmake-mode-pkg.el
+  cmake-mode-20250805.1455/cmake-mode.el
+ ✓ Success:
+  2025-08-16T23:53:00+0000  cmake-mode-20250805.1455.entry
+  2025-08-16T23:53:00+0000  cmake-mode-20250805.1455.tar
+Built cmake-mode in 8.909s, finished at 2025-08-16T23:53:01+0000

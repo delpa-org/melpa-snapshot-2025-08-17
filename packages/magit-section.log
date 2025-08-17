@@ -1,0 +1,22 @@
+Package: magit-section
+Fetcher: github
+Source:  https://github.com/magit/magit
+
+Updating /mnt/store/melpa/working/magit-section/
+Checking out 649bc9dc328b8cb7519292be4f5c9cac13cf3466
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/magit-section/
+  to /tmp/magit-sectionhklwoP/magit-section-20250813.1330
+  ! lisp/magit-section.el -> magit-section.el
+  ! docs/magit-section.texi -> magit-section.texi
+Generating magit-section.info
+Created magit-section-20250813.1330.tar containing:
+  magit-section-20250813.1330/
+  magit-section-20250813.1330/dir
+  magit-section-20250813.1330/magit-section-pkg.el
+  magit-section-20250813.1330/magit-section.el
+  magit-section-20250813.1330/magit-section.info
+ ✓ Success:
+  2025-08-17T00:25:49+0000  magit-section-20250813.1330.entry
+  2025-08-17T00:25:49+0000  magit-section-20250813.1330.tar
+Built magit-section in 5.294s, finished at 2025-08-17T00:25:50+0000

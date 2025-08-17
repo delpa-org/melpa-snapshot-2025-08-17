@@ -1,0 +1,32 @@
+Package: org-vcard
+Fetcher: github
+Source:  https://github.com/pinoaffe/org-vcard
+
+Updating /mnt/store/melpa/working/org-vcard/
+Checking out cca90b1dabe2ec25699628ba704221bea67324dd
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-vcard/
+  to /tmp/org-vcardczU00p/org-vcard-20250724.1049
+    org-vcard.el -> org-vcard.el
+    styles => styles
+Created org-vcard-20250724.1049.tar containing:
+  org-vcard-20250724.1049/
+  org-vcard-20250724.1049/org-vcard-pkg.el
+  org-vcard-20250724.1049/org-vcard.el
+  org-vcard-20250724.1049/styles/
+  org-vcard-20250724.1049/styles/flat/
+  org-vcard-20250724.1049/styles/flat/functions.el
+  org-vcard-20250724.1049/styles/flat/mappings/
+  org-vcard-20250724.1049/styles/flat/mappings/en
+  org-vcard-20250724.1049/styles/flat/mappings/en_AU
+  org-vcard-20250724.1049/styles/flat/mappings/en_US
+  org-vcard-20250724.1049/styles/tree/
+  org-vcard-20250724.1049/styles/tree/functions.el
+  org-vcard-20250724.1049/styles/tree/mappings/
+  org-vcard-20250724.1049/styles/tree/mappings/en
+  org-vcard-20250724.1049/styles/tree/mappings/en_AU
+  org-vcard-20250724.1049/styles/tree/mappings/en_US
+ ✓ Success:
+  2025-08-17T00:35:13+0000  org-vcard-20250724.1049.entry
+  2025-08-17T00:35:13+0000  org-vcard-20250724.1049.tar
+Built org-vcard in 2.864s, finished at 2025-08-17T00:35:14+0000

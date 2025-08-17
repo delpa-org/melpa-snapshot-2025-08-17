@@ -1,0 +1,18 @@
+Package: dispwatch
+Fetcher: github
+Source:  https://github.com/mnp/dispwatch
+
+Updating /mnt/store/melpa/working/dispwatch/
+Checking out 03abbac89a9f625aaa1a808dd49ae4906f466421
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/dispwatch/
+  to /tmp/dispwatch5G8BMO/dispwatch-20210305.342
+    dispwatch.el -> dispwatch.el
+Created dispwatch-20210305.342.tar containing:
+  dispwatch-20210305.342/
+  dispwatch-20210305.342/dispwatch-pkg.el
+  dispwatch-20210305.342/dispwatch.el
+ ✓ Success:
+  2025-08-16T23:58:52+0000  dispwatch-20210305.342.entry
+  2025-08-16T23:58:52+0000  dispwatch-20210305.342.tar
+Built dispwatch in 2.709s, finished at 2025-08-16T23:58:53+0000

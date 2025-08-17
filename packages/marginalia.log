@@ -1,0 +1,18 @@
+Package: marginalia
+Fetcher: github
+Source:  https://github.com/minad/marginalia
+
+Updating /mnt/store/melpa/working/marginalia/
+Checking out 6e3412ce57b9c87c2d66bc8814aa1a3fdb2e929f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/marginalia/
+  to /tmp/marginaliaXPUU7r/marginalia-20250728.240
+    marginalia.el -> marginalia.el
+Created marginalia-20250728.240.tar containing:
+  marginalia-20250728.240/
+  marginalia-20250728.240/marginalia-pkg.el
+  marginalia-20250728.240/marginalia.el
+ ✓ Success:
+  2025-08-17T00:26:09+0000  marginalia-20250728.240.entry
+  2025-08-17T00:26:09+0000  marginalia-20250728.240.tar
+Built marginalia in 3.442s, finished at 2025-08-17T00:26:10+0000

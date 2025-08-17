@@ -1,0 +1,18 @@
+Package: frameshot
+Fetcher: github
+Source:  https://github.com/tarsius/frameshot
+
+Updating /mnt/store/melpa/working/frameshot/
+Checking out c9a630aea2713a7111e4423426d868383ab7073f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/frameshot/
+  to /tmp/frameshotRVx5wj/frameshot-20250815.1806
+    frameshot.el -> frameshot.el
+Created frameshot-20250815.1806.tar containing:
+  frameshot-20250815.1806/
+  frameshot-20250815.1806/frameshot-pkg.el
+  frameshot-20250815.1806/frameshot.el
+ ✓ Success:
+  2025-08-17T00:10:13+0000  frameshot-20250815.1806.entry
+  2025-08-17T00:10:13+0000  frameshot-20250815.1806.tar
+Built frameshot in 2.743s, finished at 2025-08-17T00:10:14+0000

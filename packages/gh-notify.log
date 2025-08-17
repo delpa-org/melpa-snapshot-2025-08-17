@@ -1,0 +1,18 @@
+Package: gh-notify
+Fetcher: github
+Source:  https://github.com/anticomputer/gh-notify
+
+Updating /mnt/store/melpa/working/gh-notify/
+Checking out eb14b84d10d23be80a1e48f3d74c4f8ff144adf8
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gh-notify/
+  to /tmp/gh-notifywt2uou/gh-notify-20250215.2257
+    gh-notify.el -> gh-notify.el
+Created gh-notify-20250215.2257.tar containing:
+  gh-notify-20250215.2257/
+  gh-notify-20250215.2257/gh-notify-pkg.el
+  gh-notify-20250215.2257/gh-notify.el
+ ✓ Success:
+  2025-08-17T00:11:07+0000  gh-notify-20250215.2257.entry
+  2025-08-17T00:11:07+0000  gh-notify-20250215.2257.tar
+Built gh-notify in 2.966s, finished at 2025-08-17T00:11:08+0000

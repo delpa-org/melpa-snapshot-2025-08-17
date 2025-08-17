@@ -1,0 +1,20 @@
+Package: shell-maker
+Fetcher: github
+Source:  https://github.com/xenodium/shell-maker
+
+Updating /mnt/store/melpa/working/shell-maker/
+Checking out d5748939c7209f927a4e563f03ad8a94cf5f802b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/shell-maker/
+  to /tmp/shell-makerDPPu5N/shell-maker-20250812.1409
+    markdown-overlays.el -> markdown-overlays.el
+    shell-maker.el -> shell-maker.el
+Created shell-maker-20250812.1409.tar containing:
+  shell-maker-20250812.1409/
+  shell-maker-20250812.1409/markdown-overlays.el
+  shell-maker-20250812.1409/shell-maker-pkg.el
+  shell-maker-20250812.1409/shell-maker.el
+ ✓ Success:
+  2025-08-17T00:45:26+0000  shell-maker-20250812.1409.entry
+  2025-08-17T00:45:26+0000  shell-maker-20250812.1409.tar
+Built shell-maker in 5.508s, finished at 2025-08-17T00:45:27+0000

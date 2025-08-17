@@ -1,0 +1,18 @@
+Package: closql
+Fetcher: github
+Source:  https://github.com/magit/closql
+
+Updating /mnt/store/melpa/working/closql/
+Checking out 08194fb97deb3a83863da7731cb316aa62058f22
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/closql/
+  to /tmp/closqljaLnoF/closql-20250815.1802
+    closql.el -> closql.el
+Created closql-20250815.1802.tar containing:
+  closql-20250815.1802/
+  closql-20250815.1802/closql-pkg.el
+  closql-20250815.1802/closql.el
+ ✓ Success:
+  2025-08-16T23:52:49+0000  closql-20250815.1802.entry
+  2025-08-16T23:52:49+0000  closql-20250815.1802.tar
+Built closql in 2.967s, finished at 2025-08-16T23:52:50+0000

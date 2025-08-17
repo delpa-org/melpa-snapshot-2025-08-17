@@ -1,0 +1,18 @@
+Package: plaster
+Fetcher: github
+Source:  https://github.com/Shirakumo/plaster
+
+Updating /mnt/store/melpa/working/plaster/
+Checking out e3cfbfb4aa874efe2fb5f8f09818d5f90cd9f22c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/plaster/
+  to /tmp/plasterKKlvtR/plaster-20250811.1925
+    plaster.el -> plaster.el
+Created plaster-20250811.1925.tar containing:
+  plaster-20250811.1925/
+  plaster-20250811.1925/plaster-pkg.el
+  plaster-20250811.1925/plaster.el
+ ✓ Success:
+  2025-08-17T00:38:35+0000  plaster-20250811.1925.entry
+  2025-08-17T00:38:35+0000  plaster-20250811.1925.tar
+Built plaster in 2.947s, finished at 2025-08-17T00:38:36+0000

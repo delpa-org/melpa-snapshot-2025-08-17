@@ -1,0 +1,20 @@
+Package: llama
+Fetcher: github
+Source:  https://github.com/tarsius/llama
+
+Updating /mnt/store/melpa/working/llama/
+Checking out bf586c02ddf5cf2eb0bab468b99436018887bbec
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/llama/
+  to /tmp/llamacXWaHk/llama-20250808.1023
+    llama.el -> llama.el
+    .dir-locals.el -> .dir-locals.el
+Created llama-20250808.1023.tar containing:
+  llama-20250808.1023/
+  llama-20250808.1023/.dir-locals.el
+  llama-20250808.1023/llama-pkg.el
+  llama-20250808.1023/llama.el
+ ✓ Success:
+  2025-08-17T00:24:26+0000  llama-20250808.1023.entry
+  2025-08-17T00:24:26+0000  llama-20250808.1023.tar
+Built llama in 3.291s, finished at 2025-08-17T00:24:27+0000

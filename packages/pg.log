@@ -1,0 +1,26 @@
+Package: pg
+Fetcher: github
+Source:  https://github.com/emarsden/pg-el
+
+Updating /mnt/store/melpa/working/pg/
+Checking out 991bd9429d30b05a351fe2d46e628569ce6b661c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/pg/
+  to /tmp/pgbmyGUD/pg-20250813.1346
+    pg-bm25.el -> pg-bm25.el
+    pg-geometry.el -> pg-geometry.el
+    pg-gis.el -> pg-gis.el
+    pg-lo.el -> pg-lo.el
+    pg.el -> pg.el
+Created pg-20250813.1346.tar containing:
+  pg-20250813.1346/
+  pg-20250813.1346/pg-bm25.el
+  pg-20250813.1346/pg-geometry.el
+  pg-20250813.1346/pg-gis.el
+  pg-20250813.1346/pg-lo.el
+  pg-20250813.1346/pg-pkg.el
+  pg-20250813.1346/pg.el
+ ✓ Success:
+  2025-08-17T00:37:53+0000  pg-20250813.1346.entry
+  2025-08-17T00:37:53+0000  pg-20250813.1346.tar
+Built pg in 3.861s, finished at 2025-08-17T00:37:54+0000

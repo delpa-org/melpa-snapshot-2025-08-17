@@ -1,0 +1,18 @@
+Package: srcery-theme
+Fetcher: github
+Source:  https://github.com/srcery-colors/srcery-emacs
+
+Updating /mnt/store/melpa/working/srcery-theme/
+Checking out a0e3409c97dc24f3468a352a4fcf00ed9923cac7
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/srcery-theme/
+  to /tmp/srcery-theme5XSslN/srcery-theme-20250728.1144
+    srcery-theme.el -> srcery-theme.el
+Created srcery-theme-20250728.1144.tar containing:
+  srcery-theme-20250728.1144/
+  srcery-theme-20250728.1144/srcery-theme-pkg.el
+  srcery-theme-20250728.1144/srcery-theme.el
+ ✓ Success:
+  2025-08-17T00:48:19+0000  srcery-theme-20250728.1144.entry
+  2025-08-17T00:48:19+0000  srcery-theme-20250728.1144.tar
+Built srcery-theme in 2.691s, finished at 2025-08-17T00:48:19+0000

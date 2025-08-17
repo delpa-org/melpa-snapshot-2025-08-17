@@ -1,0 +1,18 @@
+Package: plumber
+Fetcher: github
+Source:  https://github.com/8dcc/plumber.el
+
+Updating /mnt/store/melpa/working/plumber/
+Checking out ddab8a2a81eb9d59c29e2ce19752fbe4fef4f254
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/plumber/
+  to /tmp/plumberHaTeDW/plumber-20250306.1106
+    plumber.el -> plumber.el
+Created plumber-20250306.1106.tar containing:
+  plumber-20250306.1106/
+  plumber-20250306.1106/plumber-pkg.el
+  plumber-20250306.1106/plumber.el
+ ✓ Success:
+  2025-08-17T00:38:41+0000  plumber-20250306.1106.entry
+  2025-08-17T00:38:41+0000  plumber-20250306.1106.tar
+Built plumber in 2.648s, finished at 2025-08-17T00:38:42+0000

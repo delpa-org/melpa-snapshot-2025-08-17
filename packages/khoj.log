@@ -1,0 +1,18 @@
+Package: khoj
+Fetcher: github
+Source:  https://github.com/khoj-ai/khoj
+
+Updating /mnt/store/melpa/working/khoj/
+Checking out bd82626084f24325464c79d67fe0a30b41062a81
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/khoj/
+  to /tmp/khojQg8bnv/khoj-20250812.529
+  ! src/interface/emacs/khoj.el -> khoj.el
+Created khoj-20250812.529.tar containing:
+  khoj-20250812.529/
+  khoj-20250812.529/khoj-pkg.el
+  khoj-20250812.529/khoj.el
+ ✓ Success:
+  2025-08-17T00:22:03+0000  khoj-20250812.529.entry
+  2025-08-17T00:22:03+0000  khoj-20250812.529.tar
+Built khoj in 4.981s, finished at 2025-08-17T00:22:04+0000

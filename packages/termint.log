@@ -1,0 +1,18 @@
+Package: termint
+Fetcher: github
+Source:  https://github.com/milanglacier/termint.el
+
+Updating /mnt/store/melpa/working/termint/
+Checking out 18f60f732dd91d274a8cbdfa2508aaa922c32708
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/termint/
+  to /tmp/termintniYXk0/termint-20250813.302
+    termint.el -> termint.el
+Created termint-20250813.302.tar containing:
+  termint-20250813.302/
+  termint-20250813.302/termint-pkg.el
+  termint-20250813.302/termint.el
+ ✓ Success:
+  2025-08-17T00:50:21+0000  termint-20250813.302.entry
+  2025-08-17T00:50:21+0000  termint-20250813.302.tar
+Built termint in 3.195s, finished at 2025-08-17T00:50:22+0000

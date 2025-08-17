@@ -1,0 +1,18 @@
+Package: helm-projectile
+Fetcher: github
+Source:  https://github.com/bbatsov/helm-projectile
+
+Updating /mnt/store/melpa/working/helm-projectile/
+Checking out e8cdb71709fd151bd6bc0f7729d54189373b1ca6
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/helm-projectile/
+  to /tmp/helm-projectileCD6hrr/helm-projectile-20250813.1413
+    helm-projectile.el -> helm-projectile.el
+Created helm-projectile-20250813.1413.tar containing:
+  helm-projectile-20250813.1413/
+  helm-projectile-20250813.1413/helm-projectile-pkg.el
+  helm-projectile-20250813.1413/helm-projectile.el
+ ✓ Success:
+  2025-08-17T00:15:45+0000  helm-projectile-20250813.1413.entry
+  2025-08-17T00:15:45+0000  helm-projectile-20250813.1413.tar
+Built helm-projectile in 3.146s, finished at 2025-08-17T00:15:45+0000

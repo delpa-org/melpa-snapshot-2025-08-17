@@ -1,0 +1,32 @@
+Package: ccls
+Fetcher: github
+Source:  https://github.com/emacs-lsp/emacs-ccls
+
+Updating /mnt/store/melpa/working/ccls/
+Checking out 28c7930c89c48a8f8e0ff5a62734f587f54e52be
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ccls/
+  to /tmp/cclsyqp1Co/ccls-20250301.131
+    ccls-call-hierarchy.el -> ccls-call-hierarchy.el
+    ccls-code-lens.el -> ccls-code-lens.el
+    ccls-common.el -> ccls-common.el
+    ccls-inheritance-hierarchy.el -> ccls-inheritance-hierarchy.el
+    ccls-member-hierarchy.el -> ccls-member-hierarchy.el
+    ccls-semantic-highlight.el -> ccls-semantic-highlight.el
+    ccls-tree.el -> ccls-tree.el
+    ccls.el -> ccls.el
+Created ccls-20250301.131.tar containing:
+  ccls-20250301.131/
+  ccls-20250301.131/ccls-call-hierarchy.el
+  ccls-20250301.131/ccls-code-lens.el
+  ccls-20250301.131/ccls-common.el
+  ccls-20250301.131/ccls-inheritance-hierarchy.el
+  ccls-20250301.131/ccls-member-hierarchy.el
+  ccls-20250301.131/ccls-pkg.el
+  ccls-20250301.131/ccls-semantic-highlight.el
+  ccls-20250301.131/ccls-tree.el
+  ccls-20250301.131/ccls.el
+ ✓ Success:
+  2025-08-17T02:07:45+0000  ccls-20250301.131.entry
+  2025-08-17T02:07:45+0000  ccls-20250301.131.tar
+Built ccls in 3.182s, finished at 2025-08-17T02:07:46+0000

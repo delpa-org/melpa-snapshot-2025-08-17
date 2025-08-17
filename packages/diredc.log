@@ -1,0 +1,18 @@
+Package: diredc
+Fetcher: github
+Source:  https://github.com/Boruch-Baum/emacs-diredc
+
+Updating /mnt/store/melpa/working/diredc/
+Checking out 0f534d81871889bfd5cfff9202351ad1768f4d38
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/diredc/
+  to /tmp/diredc9H0PyY/diredc-20250806.44
+    diredc.el -> diredc.el
+Created diredc-20250806.44.tar containing:
+  diredc-20250806.44/
+  diredc-20250806.44/diredc-pkg.el
+  diredc-20250806.44/diredc.el
+ ✓ Success:
+  2025-08-16T23:58:40+0000  diredc-20250806.44.entry
+  2025-08-16T23:58:40+0000  diredc-20250806.44.tar
+Built diredc in 3.228s, finished at 2025-08-16T23:58:41+0000

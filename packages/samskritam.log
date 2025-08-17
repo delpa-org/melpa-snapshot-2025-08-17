@@ -1,0 +1,18 @@
+Package: samskritam
+Fetcher: github
+Source:  https://github.com/thapakrish/samskritam.el
+
+Updating /mnt/store/melpa/working/samskritam/
+Checking out 07fd19057dc8122c6f7174bcd9b36ce711375385
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/samskritam/
+  to /tmp/samskritamkrRiPp/samskritam-20250815.440
+    samskritam.el -> samskritam.el
+Created samskritam-20250815.440.tar containing:
+  samskritam-20250815.440/
+  samskritam-20250815.440/samskritam-pkg.el
+  samskritam-20250815.440/samskritam.el
+ ✓ Success:
+  2025-08-17T00:44:14+0000  samskritam-20250815.440.entry
+  2025-08-17T00:44:14+0000  samskritam-20250815.440.tar
+Built samskritam in 3.013s, finished at 2025-08-17T00:44:14+0000
